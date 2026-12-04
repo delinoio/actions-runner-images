@@ -842,11 +842,11 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2026-12-03T02:39:34.951Z",
-        "status": "unchanged",
-        "imageVersion": "20261122.23.1",
+        "checkedAt": "2026-12-04T02:31:15.712Z",
+        "status": "waiting-for-release",
+        "imageVersion": "20261129.29.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
-        "sourceRevision": "710e8ff2142ab0ff47974681dba1ae59b2ac4982",
+        "sourceRevision": null,
         "docsRevision": "019926a6599fc2a2d86d8a85b0ab85e507b1923f",
         "code": null,
         "latestError": null,
@@ -1662,11 +1662,11 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2026-12-03T02:39:33.782Z",
-        "status": "unchanged",
-        "imageVersion": "20261122.9.1",
+        "checkedAt": "2026-12-04T02:31:12.565Z",
+        "status": "waiting-for-release",
+        "imageVersion": "20261129.15.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
-        "sourceRevision": "5a6c8c9684029934a7260368a01f4787a4289bc3",
+        "sourceRevision": null,
         "docsRevision": "019926a6599fc2a2d86d8a85b0ab85e507b1923f",
         "code": null,
         "latestError": null,
