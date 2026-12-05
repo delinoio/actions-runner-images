@@ -5,173 +5,340 @@
   "images": {
     "24.04": {
       "published": {
-        "imageVersion": "20261122.23.1",
+        "imageVersion": "20261129.29.1",
         "recipeHash": "9024c08210d7a6d9f842758f398c1a41e3a36d210ca1d571d22f823e025d4f4b",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
-        "sourceRevision": "710e8ff2142ab0ff47974681dba1ae59b2ac4982",
-        "releaseTag": "ubuntu24/20261122.23",
-        "inventoryHash": "sha256:8a26a4402499ea7e5c339a418f04b2905bd2ac0816c16e7c6a0b62108b00f4db",
+        "sourceRevision": "869a8c5bac4db14fb1aa56a3a3aa28db5b23e253",
+        "releaseTag": "ubuntu24/20261129.29",
+        "inventoryHash": "sha256:1aebb1a644e39151382f821014b05689bcf65bcf44b9a703a55ffcfb60d5c843",
         "configurationRepair": null,
-        "digest": "sha256:4357d11ff04350588e0e7943c5ff45878c25869117484e5a1deda52ce49d09a0",
-        "ref": "ghcr.io/delinoio/actions-runner-images@sha256:4357d11ff04350588e0e7943c5ff45878c25869117484e5a1deda52ce49d09a0",
-        "tag": "ubuntu24-20261122.23.1-9024c08210d7-46098242848-1",
-        "publishedAt": "2026-11-28T04:03:10.900Z",
+        "digest": "sha256:a4b8694c97ad5cb3a62483ca4549040292d5899bc5bbc00fcb9ec7647d8ff8d0",
+        "ref": "ghcr.io/delinoio/actions-runner-images@sha256:a4b8694c97ad5cb3a62483ca4549040292d5899bc5bbc00fcb9ec7647d8ff8d0",
+        "tag": "ubuntu24-20261129.29.1-9024c08210d7-47467729355-1",
+        "publishedAt": "2026-12-05T04:22:40.477Z",
         "validation": {
-          "digest": "sha256:4357d11ff04350588e0e7943c5ff45878c25869117484e5a1deda52ce49d09a0",
-          "verifiedAt": "2026-11-28T04:02:57.589Z",
+          "digest": "sha256:a4b8694c97ad5cb3a62483ca4549040292d5899bc5bbc00fcb9ec7647d8ff8d0",
+          "verifiedAt": "2026-12-05T04:22:27.114Z",
           "softwareInventory": "passed",
           "aptInventory": "passed",
           "sandboxCompilation": "passed"
         },
         "layers": [
           {
-            "digest": "sha256:65cec27a15835d3ee611047e12caecac3991289542893628801d9cdd6b79d8e4",
-            "size": 794724442,
-            "uncompressed": 1663518720
+            "digest": "sha256:e7d167695ab052f8fb60341dfe45378c8c384f76237be4243e79d8446e47509d",
+            "size": 793112125,
+            "uncompressed": 1662351360
           },
           {
-            "digest": "sha256:6e5f6fe4424128edb9397471cae2eb46bc7ad669f082a26c2152577ad2ea1de0",
-            "size": 905932901,
-            "uncompressed": 2067496960
+            "digest": "sha256:330a7083cdbd487d0e80170fac4d8d830443d5f30c402afc2866b9cb42a60447",
+            "size": 905937042,
+            "uncompressed": 2067537920
           },
           {
-            "digest": "sha256:757caae62cf84814e2012816fe294840ed8cd1554f611cd7f3f2061a104a809f",
-            "size": 911627023,
-            "uncompressed": 1977763840
+            "digest": "sha256:8330bbaee4e14e385d0df933a675c154e86bfdd33f1b1da30bd642140b148a50",
+            "size": 911666326,
+            "uncompressed": 1977753600
           },
           {
-            "digest": "sha256:984105fea9a6110617254991a5f4221668142eed92d9e4209e30556104765583",
-            "size": 696802686,
+            "digest": "sha256:0c0b3fbe7399bccaeb80efc4e68491404bba04713707b6eb3394f5b8710377f7",
+            "size": 696836625,
             "uncompressed": 2005708800
           },
           {
-            "digest": "sha256:720f389236643d805a6fc84b4e9ca6a3d5459a0ee85696f2c6fe513bcfb7adfd",
-            "size": 676581715,
-            "uncompressed": 1900738560
+            "digest": "sha256:56da7011b84c4fd24ba97be62929ef0eb504f2c8f244bea688c6ba494df03783",
+            "size": 676612588,
+            "uncompressed": 1900840960
           },
           {
-            "digest": "sha256:c4580406df69131512c695f5f89e3697e5a2885fd1ce9f4af1202b59f70e5aea",
-            "size": 1035391531,
-            "uncompressed": 1964830720
+            "digest": "sha256:e1dc4c22fdfd5ab032f6e095c5664022fa2abc753356a446d94c11cf49a2877b",
+            "size": 1035713153,
+            "uncompressed": 1965209600
           },
           {
-            "digest": "sha256:f7df41d127cf67b0745583a1d8ecb4d894e839bf0758900a245baf8ab8409d98",
-            "size": 761484557,
-            "uncompressed": 2095226880
+            "digest": "sha256:ade1ea570222e007e38c4d23c6c91b2498c0fbb718f5d068963f50384ebd0ce5",
+            "size": 748940957,
+            "uncompressed": 2077808640
           },
           {
-            "digest": "sha256:043b6250ccb9c4b4a99008ceae4e1db3478e0730fa57e6979790916b70bd3bca",
-            "size": 848387433,
-            "uncompressed": 1864857600
+            "digest": "sha256:dff8f708e91608e5856e600799f35b3544359bc49dad853302d38ce91b0122f8",
+            "size": 903985768,
+            "uncompressed": 1991127040
           },
           {
-            "digest": "sha256:941a3e64999ba234039534a0b8e00ab3c664c1358cb4a50a2a069ec2715253ff",
-            "size": 689258055,
-            "uncompressed": 2036357120
+            "digest": "sha256:7f35cef5122d8163020ae81a025ce273eaec59f1b83688b1c21d651694e76f80",
+            "size": 702125463,
+            "uncompressed": 2136166400
           },
           {
-            "digest": "sha256:ed2c9679139c96e699b586a7a79b6ba1eb624a7b154ac0052387ce182d183479",
-            "size": 756672633,
-            "uncompressed": 2072053760
+            "digest": "sha256:928e8bd8a14ae12809ad307503cdda5faadc4f01434c881ce1f7281e688b0188",
+            "size": 785669704,
+            "uncompressed": 2077265920
           },
           {
-            "digest": "sha256:3acbc98d80d8e76f75d5fbbd28009efeb3a20dd85bbde9aec65df5ebc2fcd87f",
-            "size": 520784758,
-            "uncompressed": 1835765760
+            "digest": "sha256:4eac2d480e9bcd28991832641845072327b29f0c8638bc8a56daef6aea03c903",
+            "size": 401353435,
+            "uncompressed": 1519523840
           },
           {
-            "digest": "sha256:8c3de8a48c6773d71cc59667acb093f553dbe81f6a8fd97b835787e50f0c6207",
-            "size": 453402658,
+            "digest": "sha256:90aa52e40d862241115101a03ec0da58271d967ce09ef47c429f82fa8df1e097",
+            "size": 453407411,
             "uncompressed": 2135664640
           },
           {
-            "digest": "sha256:396dfd9b15047439bfc0995d434a55935f45374008af766620d0aa11442acbc3",
-            "size": 672136271,
-            "uncompressed": 2085836800
+            "digest": "sha256:1e64fa70a424158976561bdffb048a592be53b8432e767286bf0ccafe147176e",
+            "size": 672387563,
+            "uncompressed": 2086635520
           },
           {
-            "digest": "sha256:83fd038315d83bac10932024cfb2cd8e3c9aed40668ac250064b8be2b979bee0",
-            "size": 736653103,
-            "uncompressed": 2109112320
+            "digest": "sha256:0508d6f56c19e4a7d32cbad194b63e8225102afe55637d375d7d56f8705a5917",
+            "size": 736507807,
+            "uncompressed": 2108866560
           },
           {
-            "digest": "sha256:2bdf7f24d43718d43aa9336c16184805958793f567da6eaefa32034cba93b047",
-            "size": 1211506734,
+            "digest": "sha256:e4cdf4c86fad1ce5262e186e43adf7024985c7ca99fb3e7f26dc3843166458af",
+            "size": 1211510431,
             "uncompressed": 2071582720
           },
           {
-            "digest": "sha256:0f83e713de8cc039bc8864ffb0cf7431d32645043674c063dcd4e8cb2c6e9361",
-            "size": 740779395,
+            "digest": "sha256:7644de78a3064832f066c020aac325b21ba7ae57b9207bf636a69b2f2caa5c6c",
+            "size": 740776487,
             "uncompressed": 2118983680
           },
           {
-            "digest": "sha256:355091c857d8e9c370e3ee90cfa022a2a799e6b42522c1492c835b77b3780470",
-            "size": 720190587,
+            "digest": "sha256:9c5e910540e1983247512e39f3c9e5febeb6ea9466ce02462bb41e1814ce1b60",
+            "size": 720197061,
             "uncompressed": 2122076160
           },
           {
-            "digest": "sha256:bcf1bdf8ccd938dfe1d336d664afbfa92a273dda90497450a81ef39238890b17",
-            "size": 715620611,
+            "digest": "sha256:fb37659ddf2a4a520b343084b4080b0be5abb9f7c71d7892eea13e3279356226",
+            "size": 715629763,
             "uncompressed": 2099906560
           },
           {
-            "digest": "sha256:42ea327a61ba954fa37ed30cd82b1785e4a65e0480f973ffca6efbb79d700bbd",
-            "size": 870818582,
+            "digest": "sha256:dd3197d8b444e45d66490c7a563ef426905b834133863673ed1622b00bcb475f",
+            "size": 870881441,
             "uncompressed": 1752647680
           },
           {
-            "digest": "sha256:cd3bcee52393155d41e9805c712ac83c3ba9cd9748cd9a6ccf37d46f4912b0f3",
-            "size": 702026665,
-            "uncompressed": 1942589440
+            "digest": "sha256:b9d77be8080bb0da54b4c6d7e02e5b50fa4495c76faa07227e13e34646bd9fa7",
+            "size": 706182392,
+            "uncompressed": 1958369280
           },
           {
-            "digest": "sha256:64985a599711cc99a0afcb7ad49864ea71a8b581904d982de4e98a57a112e506",
-            "size": 546589515,
-            "uncompressed": 2098186240
+            "digest": "sha256:53eaea1bd83d7f51707b4676c48b9e569e76bfbc6e6218464987832dcc177bd7",
+            "size": 546795311,
+            "uncompressed": 2098432000
           },
           {
-            "digest": "sha256:e7aabee9b12663e20b6676ca2fd2d74e59c32815ee4d1ca92d13412fbd96140b",
-            "size": 658938284,
-            "uncompressed": 2084198400
+            "digest": "sha256:47bca076a9723281a32ee54acf2d6f5ebce870190d0a8e54e58187472bcc5a40",
+            "size": 658301939,
+            "uncompressed": 2085591040
           },
           {
-            "digest": "sha256:17d062aecd35abc5551ed3d3a0431bc94854ad314a6423e8ab438e42cfc9fd69",
-            "size": 866116925,
-            "uncompressed": 2084433920
+            "digest": "sha256:eba7027590f07a97aa5003dd33bc3fa994f690846d03553f36185c0b67904586",
+            "size": 868676792,
+            "uncompressed": 2090844160
           },
           {
-            "digest": "sha256:c95720224d299ef8a626f2b72e8404a8810a7d8d01b0a9a8e6d68036bcfce590",
-            "size": 874833603,
+            "digest": "sha256:0e40eddc724ba7fbdb58e740731ffa37fa0a520860c6ec365cf3bc003f3bdb55",
+            "size": 874830927,
             "uncompressed": 2098503680
           },
           {
-            "digest": "sha256:da265fe855dd99fe545bbcbb7ad60e8c270534b33644492ae165ae85190e0836",
-            "size": 1049054999,
-            "uncompressed": 2008125440
+            "digest": "sha256:e3888bc7ce6e806d5df8a03f429160a9cf601cffa0509e1da0c0d2d99123b16e",
+            "size": 1049088918,
+            "uncompressed": 2008156160
           },
           {
-            "digest": "sha256:f4f37692e110506b7b10570c84ab8cd8fb62824c09a0e4ddd48594e645712f8f",
-            "size": 739465366,
+            "digest": "sha256:8685cb619a1ed16bce2b636fa681e887b7926412ccaf869a4804a07121bfbc03",
+            "size": 739465670,
             "uncompressed": 1928570880
           },
           {
-            "digest": "sha256:45526af5a61554a5e920bfde1e4ab530f8c6e5809fd3164a890f3dea42fa4415",
-            "size": 752000380,
+            "digest": "sha256:7ec217a06223491f2b58acce51f1e3b3a30dba409b158e16dd2c7f8ed8f95664",
+            "size": 752002091,
             "uncompressed": 2144245760
           },
           {
-            "digest": "sha256:f6b037d68bdfa23c7e370543700c34b8ea643d07d0350ff7f47160129a3bac67",
-            "size": 230375405,
-            "uncompressed": 1023959040
+            "digest": "sha256:c1608b7c7c85becc2697bb05886d783c2e054dbc9475fbb738d9653af8d3d377",
+            "size": 230502576,
+            "uncompressed": 1024245760
           },
           {
-            "digest": "sha256:28c8cacd3cdcc2a10e69644cef69381b4653f6d154d10185e3ea7c7784ffd080",
-            "size": 55246,
+            "digest": "sha256:c361b5c9a6be0d7e6607e8b27fc39a57cb085f0605fc6d22bfe8c4bb04489ee5",
+            "size": 55322,
             "uncompressed": 286720
           }
         ]
       },
       "history": [
+        {
+          "imageVersion": "20261129.29.1",
+          "recipeHash": "9024c08210d7a6d9f842758f398c1a41e3a36d210ca1d571d22f823e025d4f4b",
+          "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
+          "sourceRevision": "869a8c5bac4db14fb1aa56a3a3aa28db5b23e253",
+          "releaseTag": "ubuntu24/20261129.29",
+          "inventoryHash": "sha256:1aebb1a644e39151382f821014b05689bcf65bcf44b9a703a55ffcfb60d5c843",
+          "configurationRepair": null,
+          "digest": "sha256:a4b8694c97ad5cb3a62483ca4549040292d5899bc5bbc00fcb9ec7647d8ff8d0",
+          "ref": "ghcr.io/delinoio/actions-runner-images@sha256:a4b8694c97ad5cb3a62483ca4549040292d5899bc5bbc00fcb9ec7647d8ff8d0",
+          "tag": "ubuntu24-20261129.29.1-9024c08210d7-47467729355-1",
+          "publishedAt": "2026-12-05T04:22:40.477Z",
+          "validation": {
+            "digest": "sha256:a4b8694c97ad5cb3a62483ca4549040292d5899bc5bbc00fcb9ec7647d8ff8d0",
+            "verifiedAt": "2026-12-05T04:22:27.114Z",
+            "softwareInventory": "passed",
+            "aptInventory": "passed",
+            "sandboxCompilation": "passed"
+          },
+          "layers": [
+            {
+              "digest": "sha256:e7d167695ab052f8fb60341dfe45378c8c384f76237be4243e79d8446e47509d",
+              "size": 793112125,
+              "uncompressed": 1662351360
+            },
+            {
+              "digest": "sha256:330a7083cdbd487d0e80170fac4d8d830443d5f30c402afc2866b9cb42a60447",
+              "size": 905937042,
+              "uncompressed": 2067537920
+            },
+            {
+              "digest": "sha256:8330bbaee4e14e385d0df933a675c154e86bfdd33f1b1da30bd642140b148a50",
+              "size": 911666326,
+              "uncompressed": 1977753600
+            },
+            {
+              "digest": "sha256:0c0b3fbe7399bccaeb80efc4e68491404bba04713707b6eb3394f5b8710377f7",
+              "size": 696836625,
+              "uncompressed": 2005708800
+            },
+            {
+              "digest": "sha256:56da7011b84c4fd24ba97be62929ef0eb504f2c8f244bea688c6ba494df03783",
+              "size": 676612588,
+              "uncompressed": 1900840960
+            },
+            {
+              "digest": "sha256:e1dc4c22fdfd5ab032f6e095c5664022fa2abc753356a446d94c11cf49a2877b",
+              "size": 1035713153,
+              "uncompressed": 1965209600
+            },
+            {
+              "digest": "sha256:ade1ea570222e007e38c4d23c6c91b2498c0fbb718f5d068963f50384ebd0ce5",
+              "size": 748940957,
+              "uncompressed": 2077808640
+            },
+            {
+              "digest": "sha256:dff8f708e91608e5856e600799f35b3544359bc49dad853302d38ce91b0122f8",
+              "size": 903985768,
+              "uncompressed": 1991127040
+            },
+            {
+              "digest": "sha256:7f35cef5122d8163020ae81a025ce273eaec59f1b83688b1c21d651694e76f80",
+              "size": 702125463,
+              "uncompressed": 2136166400
+            },
+            {
+              "digest": "sha256:928e8bd8a14ae12809ad307503cdda5faadc4f01434c881ce1f7281e688b0188",
+              "size": 785669704,
+              "uncompressed": 2077265920
+            },
+            {
+              "digest": "sha256:4eac2d480e9bcd28991832641845072327b29f0c8638bc8a56daef6aea03c903",
+              "size": 401353435,
+              "uncompressed": 1519523840
+            },
+            {
+              "digest": "sha256:90aa52e40d862241115101a03ec0da58271d967ce09ef47c429f82fa8df1e097",
+              "size": 453407411,
+              "uncompressed": 2135664640
+            },
+            {
+              "digest": "sha256:1e64fa70a424158976561bdffb048a592be53b8432e767286bf0ccafe147176e",
+              "size": 672387563,
+              "uncompressed": 2086635520
+            },
+            {
+              "digest": "sha256:0508d6f56c19e4a7d32cbad194b63e8225102afe55637d375d7d56f8705a5917",
+              "size": 736507807,
+              "uncompressed": 2108866560
+            },
+            {
+              "digest": "sha256:e4cdf4c86fad1ce5262e186e43adf7024985c7ca99fb3e7f26dc3843166458af",
+              "size": 1211510431,
+              "uncompressed": 2071582720
+            },
+            {
+              "digest": "sha256:7644de78a3064832f066c020aac325b21ba7ae57b9207bf636a69b2f2caa5c6c",
+              "size": 740776487,
+              "uncompressed": 2118983680
+            },
+            {
+              "digest": "sha256:9c5e910540e1983247512e39f3c9e5febeb6ea9466ce02462bb41e1814ce1b60",
+              "size": 720197061,
+              "uncompressed": 2122076160
+            },
+            {
+              "digest": "sha256:fb37659ddf2a4a520b343084b4080b0be5abb9f7c71d7892eea13e3279356226",
+              "size": 715629763,
+              "uncompressed": 2099906560
+            },
+            {
+              "digest": "sha256:dd3197d8b444e45d66490c7a563ef426905b834133863673ed1622b00bcb475f",
+              "size": 870881441,
+              "uncompressed": 1752647680
+            },
+            {
+              "digest": "sha256:b9d77be8080bb0da54b4c6d7e02e5b50fa4495c76faa07227e13e34646bd9fa7",
+              "size": 706182392,
+              "uncompressed": 1958369280
+            },
+            {
+              "digest": "sha256:53eaea1bd83d7f51707b4676c48b9e569e76bfbc6e6218464987832dcc177bd7",
+              "size": 546795311,
+              "uncompressed": 2098432000
+            },
+            {
+              "digest": "sha256:47bca076a9723281a32ee54acf2d6f5ebce870190d0a8e54e58187472bcc5a40",
+              "size": 658301939,
+              "uncompressed": 2085591040
+            },
+            {
+              "digest": "sha256:eba7027590f07a97aa5003dd33bc3fa994f690846d03553f36185c0b67904586",
+              "size": 868676792,
+              "uncompressed": 2090844160
+            },
+            {
+              "digest": "sha256:0e40eddc724ba7fbdb58e740731ffa37fa0a520860c6ec365cf3bc003f3bdb55",
+              "size": 874830927,
+              "uncompressed": 2098503680
+            },
+            {
+              "digest": "sha256:e3888bc7ce6e806d5df8a03f429160a9cf601cffa0509e1da0c0d2d99123b16e",
+              "size": 1049088918,
+              "uncompressed": 2008156160
+            },
+            {
+              "digest": "sha256:8685cb619a1ed16bce2b636fa681e887b7926412ccaf869a4804a07121bfbc03",
+              "size": 739465670,
+              "uncompressed": 1928570880
+            },
+            {
+              "digest": "sha256:7ec217a06223491f2b58acce51f1e3b3a30dba409b158e16dd2c7f8ed8f95664",
+              "size": 752002091,
+              "uncompressed": 2144245760
+            },
+            {
+              "digest": "sha256:c1608b7c7c85becc2697bb05886d783c2e054dbc9475fbb738d9653af8d3d377",
+              "size": 230502576,
+              "uncompressed": 1024245760
+            },
+            {
+              "digest": "sha256:c361b5c9a6be0d7e6607e8b27fc39a57cb085f0605fc6d22bfe8c4bb04489ee5",
+              "size": 55322,
+              "uncompressed": 286720
+            }
+          ]
+        },
         {
           "imageVersion": "20261122.23.1",
           "recipeHash": "9024c08210d7a6d9f842758f398c1a41e3a36d210ca1d571d22f823e025d4f4b",
@@ -672,182 +839,15 @@
               "uncompressed": 286720
             }
           ]
-        },
-        {
-          "imageVersion": "20261101.360.1",
-          "recipeHash": "9024c08210d7a6d9f842758f398c1a41e3a36d210ca1d571d22f823e025d4f4b",
-          "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
-          "sourceRevision": "add4380b0d6685806e9192c33c37359ee0aa4023",
-          "releaseTag": "ubuntu24/20261101.360",
-          "inventoryHash": "sha256:3d9d4660fe8feb15b56f362955a0c55965f7f20329fb12eeaea23fa49cf0e0a0",
-          "configurationRepair": null,
-          "digest": "sha256:16d80e35eb4b41f491fe5cf5e5dadcaeb090c70744bc05a39a40c1903e88b4b9",
-          "ref": "ghcr.io/delinoio/actions-runner-images@sha256:16d80e35eb4b41f491fe5cf5e5dadcaeb090c70744bc05a39a40c1903e88b4b9",
-          "tag": "ubuntu24-20261101.360.1-9024c08210d7-42329287542-1",
-          "publishedAt": "2026-11-07T03:54:35.080Z",
-          "validation": {
-            "digest": "sha256:16d80e35eb4b41f491fe5cf5e5dadcaeb090c70744bc05a39a40c1903e88b4b9",
-            "verifiedAt": "2026-11-07T03:54:21.723Z",
-            "softwareInventory": "passed",
-            "aptInventory": "passed",
-            "sandboxCompilation": "passed"
-          },
-          "layers": [
-            {
-              "digest": "sha256:901aec3b499d2a4640677295ca333c839f002dea420e2766f4b8c35bab5b2b97",
-              "size": 785291745,
-              "uncompressed": 1644288000
-            },
-            {
-              "digest": "sha256:684cfc48bd41a5d7d49ee0da96ff2f5abd9511169cad237b593f5964eb855ad8",
-              "size": 927754992,
-              "uncompressed": 2069831680
-            },
-            {
-              "digest": "sha256:6b4582e11713b69cc6fcce2f40e2c42bd4c6d0b7e3e02e1dc14ad86e8b9f49ba",
-              "size": 898644739,
-              "uncompressed": 2011944960
-            },
-            {
-              "digest": "sha256:a7ac81a8cef8c68751da5e3dfbe79f8d5bef038f0c47bd329550cc228f129742",
-              "size": 679076888,
-              "uncompressed": 1949470720
-            },
-            {
-              "digest": "sha256:696df8563dde0410d264919ca9173bfe37088a927516718a99d5715f8c55c6b2",
-              "size": 596177212,
-              "uncompressed": 1624268800
-            },
-            {
-              "digest": "sha256:191827c7d77e73e45958a1fd2d33a8a01e9aa2dc882fc8e1888635baa4fedcb8",
-              "size": 1022479153,
-              "uncompressed": 1931489280
-            },
-            {
-              "digest": "sha256:89515690e3a1430b00f468efa062a7dad0e766140bcb61775fce49d055de151c",
-              "size": 760425443,
-              "uncompressed": 2096527360
-            },
-            {
-              "digest": "sha256:717304420087bbdce25f5cb8008ecc48a5b6343ae5fbaa313fa5b5f5630ae1b9",
-              "size": 850535084,
-              "uncompressed": 1876613120
-            },
-            {
-              "digest": "sha256:32786db6b6f8c45a873e55e61c42246248a6523389ad71f617849389e47819f0",
-              "size": 689198164,
-              "uncompressed": 2036142080
-            },
-            {
-              "digest": "sha256:476b01139469dfd9e1c3f1bd9ed29fcb60d401004dfca4db008e0708a672d9e5",
-              "size": 759877307,
-              "uncompressed": 2079129600
-            },
-            {
-              "digest": "sha256:05ee39d34727308a998b59d1a08983fab93f4d6f922d77ef8a21e23a105a8637",
-              "size": 533121266,
-              "uncompressed": 1865287680
-            },
-            {
-              "digest": "sha256:6ed2dccb09c0dee877cbb3dedbad10d128350cc82a79bf4edec1a265c3f50a59",
-              "size": 453409601,
-              "uncompressed": 2135664640
-            },
-            {
-              "digest": "sha256:8f9d85020b7261534fd8f2256e73a51bf032235348dca0edd29c8f42e57a51e5",
-              "size": 665694989,
-              "uncompressed": 2071275520
-            },
-            {
-              "digest": "sha256:2a06147c11b9162c0154a4ab85ed9d74062605f2162851c97195a0afbdabcbbf",
-              "size": 735112320,
-              "uncompressed": 2110525440
-            },
-            {
-              "digest": "sha256:b1d346b470af4a8d9642f6c9a047e75aa761a2671704ac8d0ef7892ef121e605",
-              "size": 1214905156,
-              "uncompressed": 2076231680
-            },
-            {
-              "digest": "sha256:01205eb57ac71763f2f491d4f4a23f4f38bc19710c31e3fbcf145974ec160558",
-              "size": 740779926,
-              "uncompressed": 2118983680
-            },
-            {
-              "digest": "sha256:93b84b3de26b053c245cf7bbfc6512ede5978577eb9750d97900eae9122fb62d",
-              "size": 720206481,
-              "uncompressed": 2122076160
-            },
-            {
-              "digest": "sha256:003ee13c185a9d9a5078fe31ba1f742ce93bc71229efa91419ed2da00fa4bdf7",
-              "size": 715530770,
-              "uncompressed": 2099875840
-            },
-            {
-              "digest": "sha256:2d39b096c5286031270b6c22695dd149e9bfd55916a21b88835f2a1e10d4dd2f",
-              "size": 870845074,
-              "uncompressed": 1752494080
-            },
-            {
-              "digest": "sha256:c98e93de5c07db8ce0b26d77ea673528653b3a15abf95b42c770df9ee1997181",
-              "size": 704664528,
-              "uncompressed": 1944565760
-            },
-            {
-              "digest": "sha256:ae0fd5fabfbcf75e6cc95ba480cb464081db3a1dfb46783d23285b41c1a72f66",
-              "size": 537681700,
-              "uncompressed": 2097141760
-            },
-            {
-              "digest": "sha256:be34c69271819d8700eacddc1476cfe45349a5ba87eb71431f9310ea2ed112f2",
-              "size": 693539602,
-              "uncompressed": 2087352320
-            },
-            {
-              "digest": "sha256:8b768c41df1a385c6422dee54c23f9db8ec6153a0075f459fd85455ee3bc940c",
-              "size": 864031081,
-              "uncompressed": 2100152320
-            },
-            {
-              "digest": "sha256:f00a70ed08630561d168bf4c9b72879b8c89a32d966b3f91927b5af3e7c9d8cc",
-              "size": 899646681,
-              "uncompressed": 2106030080
-            },
-            {
-              "digest": "sha256:a21dd037f40ad9814beeafc0f75255053fa89a770f8fb4eca0778ea1e726b839",
-              "size": 1044954794,
-              "uncompressed": 1947504640
-            },
-            {
-              "digest": "sha256:6b78eb4fb6b6250796306879f6b68daa28de85b15ca51a95836fe263fd7cb0a9",
-              "size": 645390462,
-              "uncompressed": 1966243840
-            },
-            {
-              "digest": "sha256:f0d3b994ee80d67db4ec408fb7d5d076f4c07db5b5119a60d8903b52e7030886",
-              "size": 708976721,
-              "uncompressed": 2057318400
-            },
-            {
-              "digest": "sha256:1cd7d9c8a59101a7257caee31e61c5ad66c004d4c58df938a624a830f442aab4",
-              "size": 83298164,
-              "uncompressed": 502364160
-            },
-            {
-              "digest": "sha256:90227d2eb3d9044d1eb0518748e0864997a4f767c82a50e51a5e45916c58a4ea",
-              "size": 55270,
-              "uncompressed": 286720
-            }
-          ]
         }
       ],
       "lastCheck": {
-        "checkedAt": "2026-12-04T02:31:15.712Z",
-        "status": "waiting-for-release",
+        "checkedAt": "2026-12-05T02:28:48.674Z",
+        "status": "published",
         "imageVersion": "20261129.29.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
-        "sourceRevision": null,
-        "docsRevision": "019926a6599fc2a2d86d8a85b0ab85e507b1923f",
+        "sourceRevision": "869a8c5bac4db14fb1aa56a3a3aa28db5b23e253",
+        "docsRevision": "237b61eac51a84fe74d93db2fa0b93a812d3803d",
         "code": null,
         "latestError": null,
         "maintenanceError": null
@@ -1662,12 +1662,12 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2026-12-04T02:31:12.565Z",
+        "checkedAt": "2026-12-05T02:28:52.471Z",
         "status": "waiting-for-release",
         "imageVersion": "20261129.15.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
         "sourceRevision": null,
-        "docsRevision": "019926a6599fc2a2d86d8a85b0ab85e507b1923f",
+        "docsRevision": "237b61eac51a84fe74d93db2fa0b93a812d3803d",
         "code": null,
         "latestError": null,
         "maintenanceError": null
