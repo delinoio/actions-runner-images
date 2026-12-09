@@ -842,12 +842,12 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2026-12-08T02:29:35.454Z",
+        "checkedAt": "2026-12-09T02:30:01.369Z",
         "status": "unchanged",
         "imageVersion": "20261129.29.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
         "sourceRevision": "869a8c5bac4db14fb1aa56a3a3aa28db5b23e253",
-        "docsRevision": "b156114bdc9865a117eca4e253d7e3f13d8a71a2",
+        "docsRevision": "fb760e6754e21454952fdfe402861e0d4ec54757",
         "code": null,
         "latestError": null,
         "maintenanceError": null
@@ -1667,12 +1667,12 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2026-12-08T02:29:30.715Z",
-        "status": "published",
+        "checkedAt": "2026-12-09T02:29:59.173Z",
+        "status": "unchanged",
         "imageVersion": "20261129.15.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
         "sourceRevision": "6bb9458384bcc195582c631b2bcb93026291043a",
-        "docsRevision": "b156114bdc9865a117eca4e253d7e3f13d8a71a2",
+        "docsRevision": "fb760e6754e21454952fdfe402861e0d4ec54757",
         "code": null,
         "latestError": null,
         "maintenanceError": null
