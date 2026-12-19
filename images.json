@@ -842,12 +842,12 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2026-12-18T02:28:08.883Z",
+        "checkedAt": "2026-12-19T02:27:38.439Z",
         "status": "unchanged",
         "imageVersion": "20261129.29.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
         "sourceRevision": "869a8c5bac4db14fb1aa56a3a3aa28db5b23e253",
-        "docsRevision": "fcb8dfea3825c8b71bc5a8a9a3a553f2ead7a319",
+        "docsRevision": "693a7c7b38612637b096bdd04dd4df230c3a8e7c",
         "code": null,
         "latestError": null,
         "maintenanceError": null
@@ -1667,13 +1667,13 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2026-12-18T02:28:15.139Z",
-        "status": "waiting-for-release",
+        "checkedAt": "2026-12-19T02:27:42.808Z",
+        "status": "failed",
         "imageVersion": "20261214.36.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
-        "sourceRevision": null,
-        "docsRevision": "fcb8dfea3825c8b71bc5a8a9a3a553f2ead7a319",
-        "code": null,
+        "sourceRevision": "8faf3b715938201a1f0c4dbacac8f4d5a848b875",
+        "docsRevision": "693a7c7b38612637b096bdd04dd4df230c3a8e7c",
+        "code": "PACKAGE_PAT_REJECTED",
         "latestError": null,
         "maintenanceError": null
       }
