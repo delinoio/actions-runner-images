@@ -842,7 +842,7 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2027-01-01T02:29:23.859Z",
+        "checkedAt": "2027-01-02T02:28:54.914Z",
         "status": "unchanged",
         "imageVersion": "20261129.29.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
@@ -1657,7 +1657,7 @@
         }
       ],
       "lastCheck": {
-        "checkedAt": "2027-01-01T02:29:23.112Z",
+        "checkedAt": "2027-01-02T02:28:55.790Z",
         "status": "failed",
         "imageVersion": "20261220.41.1",
         "recipeRevision": "79e3900d701b57058a841935c943db23e095fc94",
